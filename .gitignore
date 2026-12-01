@@ -1,0 +1,6 @@
+/config.ini
+/var/
+/node_modules/
+/output/
+__pycache__/
+*.zip
