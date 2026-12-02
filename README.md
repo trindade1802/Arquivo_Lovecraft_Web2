@@ -4,7 +4,7 @@ Aplicação de Desenvolvimento Web 2 baseada no site sobre H.P. Lovecraft criado
 
 | Endereço exigido na entrega | Link |
 | --- | --- |
-| Aplicação hospedada | PENDENTE_APP_URL — preencher com a URL HTTPS após publicar |
+| Aplicação hospedada | [Arquivo Lovecraft — aplicação na Locaweb](https://hplovecraft-wiki1.websiteseguro.com) |
 | Repositório público no GitHub ou GitLab | [GitHub — trindade1802/Arquivo_Lovecraft_Web2](https://github.com/trindade1802/Arquivo_Lovecraft_Web2) |
 
 ## Instalação local com XAMPP
