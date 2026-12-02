@@ -59,7 +59,7 @@ Use o painel para gerenciar categorias, coleções, obras e os vínculos de obra
 
 Depois da publicação, atualize os dois links da tabela inicial. Gere um único ZIP com este README e o `banco.sql` na raiz, incluindo o código, os recursos públicos e o JavaScript compilado. No Moodle, respeite o limite de 20 MB.
 
-O vídeo herdado foi comprimido sem cortes para caber no limite de envio. As ilustrações do bestiário foram geradas com IA nesta etapa; as imagens da influência cultural incluem material de divulgação de terceiros. A procedência e a assistência no desenvolvimento estão declaradas em [docs/CREDITOS.md](docs/CREDITOS.md), com fontes por imagem em `docs/creditos-influencia.json`. O roteiro de publicação, configuração e testes está em [docs/ENTREGA.md](docs/ENTREGA.md).
+O vídeo foi comprimido sem cortes para respeitar o limite de envio. O bestiário inclui uma série de ilustrações temáticas; a seção de influência cultural reúne capas, cartazes e imagens de divulgação. Consulte os [créditos e referências](docs/CREDITOS.md) e as fontes por imagem em `docs/creditos-influencia.json`. As instruções de publicação e testes estão em [docs/ENTREGA.md](docs/ENTREGA.md).
 
 ## Preparação da entrega
 

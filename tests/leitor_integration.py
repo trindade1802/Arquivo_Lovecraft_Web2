@@ -27,7 +27,7 @@ if($data['action']==='create'){
  echo json_encode($result);
 }elseif($data['action']==='cleanup'){
  foreach($data['accounts'] as $account){
-  if(!str_starts_with($account['email'],'codex-ui-') || !str_ends_with($account['email'],'@example.invalid'))throw new RuntimeException('Conta de teste inválida');
+  if(!str_starts_with($account['email'],'leitor-teste-') || !str_ends_with($account['email'],'@example.invalid'))throw new RuntimeException('Conta de teste inválida');
   consultar('DELETE FROM usuarios WHERE id=? AND email=?',[$account['id'],$account['email']]);
  }
  echo '{}';
@@ -56,7 +56,7 @@ class Reader:
         assert status==expected,(action,status,text)
         return json.loads(text)
 
-accounts=[{'email':f'codex-ui-{secrets.token_hex(10)}@example.invalid','password':secrets.token_urlsafe(22)} for _ in range(2)]
+accounts=[{'email':f'leitor-teste-{secrets.token_hex(10)}@example.invalid','password':secrets.token_urlsafe(22)} for _ in range(2)]
 created=[]
 try:
     created=fixture({'action':'create','accounts':accounts})

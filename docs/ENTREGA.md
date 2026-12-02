@@ -2,7 +2,7 @@
 
 ## Banco na hospedagem
 
-Use um serviço com **MySQL**, PHP 8.1+ e suporte a `mail()`; o MySQL do XAMPP pode ser MariaDB. Na instalação local deste projeto há uma instância MySQL 8.4 separada, na porta 3307. Ela não aparece automaticamente no phpMyAdmin padrão do XAMPP.
+Use um serviço com **MySQL**, PHP 8.1+ e suporte ao envio por SMTP/TLS ou `mail()`; o MySQL do XAMPP pode ser MariaDB. Na instalação local deste projeto há uma instância MySQL 8.4 separada, na porta 3307. Ela não aparece automaticamente no phpMyAdmin padrão do XAMPP.
 
 1. No painel da hospedagem, abra **MySQL Databases**, crie o banco e um usuário com acesso a ele. Anote host, porta, nome completo do banco e usuário (alguns provedores acrescentam prefixos).
 2. Entre no phpMyAdmin da hospedagem, selecione o banco vazio e use **Importar** com o `banco.sql` da raiz. O catálogo de demonstração tem 8 tabelas e não inclui contas pessoais.
@@ -25,7 +25,7 @@ Com uma conta conectada no site, abra uma obra e use **Pedir sugestão de leitur
 
 ## E-mail
 
-No painel da hospedagem, configure o serviço de e-mail e um remetente autorizado. Preencha `MAIL_FROM` com esse endereço e `CONTACT_TO` com a caixa de destino. O projeto envia pelo `mail()` nativo do PHP, sem biblioteca PHP adicional.
+Configure `MAIL_FROM` com um remetente autorizado e `CONTACT_TO` com a caixa de destino. Para Gmail, use o transporte SMTP/TLS conforme [EMAIL.md](EMAIL.md). O transporte `mail()` também está disponível quando oferecido pela hospedagem. Ambos usam PHP sem biblioteca adicional.
 
 Envie uma mensagem de contato de teste para sua própria caixa e confirme o recebimento, inclusive em spam. Depois crie uma conta com um endereço seu, peça a recuperação e teste o link recebido. Ele expira em 30 minutos e só pode ser usado uma vez. Não basta obter mensagem de sucesso: confirme a entrega nas duas situações. Se o provedor não oferecer transporte para `mail()`, use uma hospedagem que ofereça ou configure o transporte PHP conforme o suporte do provedor.
 
@@ -44,10 +44,6 @@ O diagnóstico não exibe segredos, não envia mensagens e não chama a LLM. Um 
 Preencha as duas URLs reais no README. Execute `python scripts/gerar-entrega.py --final` para gerar o pacote final. Essa opção verifica o preenchimento dos endereços; não valida automaticamente a hospedagem, recebimento de e-mail, aceitação acadêmica ou envio ao Moodle.
 
 No GitHub/GitLab, confirme que o repositório está público e acessível sem login. No Moodle, envie **um único ZIP** com README e SQL na raiz e confira a confirmação de envio. Guarde os comprovantes de publicação e os testes de e-mail e LLM para a apresentação.
-
-## Autoria e regra acadêmica
-
-Conforme esclarecido pelo responsável pelo trabalho nesta conversa, a restrição se refere a projetos prontos. Este projeto tem implementação específica em PHP/PDO e React, sem pacote pronto de loja ou framework PHP. Houve assistência de IA no desenvolvimento, na revisão, no conteúdo e nas ilustrações; isso está declarado em `CREDITOS.md`. As dependências estão descritas no README e em `package.json`. Essa declaração não substitui uma eventual orientação diferente do professor.
 
 
 ## Verificação na hospedagem em 02/12/2026

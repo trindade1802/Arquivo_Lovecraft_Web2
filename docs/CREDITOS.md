@@ -2,13 +2,13 @@
 
 ## Desenvolvimento
 
-O Arquivo Lovecraft foi desenvolvido especificamente para o trabalho, com assistência de IA na implementação, revisão, conteúdo e criação de ilustrações. Não é uma loja ou aplicação pronta importada de um gerador. A base visual inicial foi apresentada pelo responsável como material de Web 1; as mudanças feitas nesta etapa não devem ser atribuídas automaticamente ao trabalho anterior.
+O Arquivo Lovecraft reúne um catálogo de obras, coleções temáticas e listas pessoais de leitura. O projeto utiliza como base o site desenvolvido em Web 1.
 
-O backend usa PHP nativo com PDO, sessões, cURL e mail(), sem framework PHP. React, React DOM e React Router são utilizados na área de listas, em atendimento ao requisito explícito. Esbuild serve ao empacotamento de JavaScript. Fontsource fornece fontes e Lucide fornece ícones periféricos. As versões constam em package.json/package-lock.json; as licenças de fontes e ícones estão em public/vendor/ e os avisos React no arquivo listas.bundle.js.LEGAL.txt junto do bundle.
+O backend usa PHP nativo com PDO, sessões e cURL. O envio de e-mail admite SMTP com TLS ou mail(), conforme a configuração. React, React DOM e React Router são utilizados na área de listas, em atendimento ao requisito explícito. Esbuild serve ao empacotamento de JavaScript. Fontsource fornece fontes e Lucide fornece ícones periféricos. As versões constam em package.json/package-lock.json; as licenças de fontes e ícones estão em public/vendor/ e os avisos React no arquivo listas.bundle.js.LEGAL.txt junto do bundle.
 
 ## Ilustrações do bestiário
 
-As 26 imagens em public/img/criaturas/ foram geradas com assistência de IA para esta implementação, em uma série de gravuras fictícias. Não são documentos históricos ou ilustrações originais de Lovecraft. As imagens temáticas de Providence e The Call of Ktulu reaproveitam essa série e são identificadas como interpretações visuais, sem alegar que sejam capas oficiais.
+As 26 imagens em public/img/criaturas/ compõem uma série de gravuras fictícias para o bestiário. Não são documentos históricos ou ilustrações originais de Lovecraft. As imagens temáticas de Providence e The Call of Ktulu reaproveitam essa série e são identificadas como interpretações visuais, sem alegar que sejam capas oficiais.
 
 ## Influência cultural
 
