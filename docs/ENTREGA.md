@@ -48,3 +48,10 @@ No GitHub/GitLab, confirme que o repositório está público e acessível sem lo
 ## Autoria e regra acadêmica
 
 Conforme esclarecido pelo responsável pelo trabalho nesta conversa, a restrição se refere a projetos prontos. Este projeto tem implementação específica em PHP/PDO e React, sem pacote pronto de loja ou framework PHP. Houve assistência de IA no desenvolvimento, na revisão, no conteúdo e nas ilustrações; isso está declarado em `CREDITOS.md`. As dependências estão descritas no README e em `package.json`. Essa declaração não substitui uma eventual orientação diferente do professor.
+
+
+## Verificação na hospedagem em 02/12/2026
+
+O endereço https://hplovecraft-wiki1.websiteseguro.com respondeu por HTTPS. Foram aprovados login, listas (criar, detalhar, renomear, excluir), adição e remoção de obras, estados de leitura, isolamento entre leitores, bloqueio de CSRF inválido e bloqueio do painel para leitor comum. Upload, visualização autenticada e remoção de foto PNG também passaram. Foram verificadas as validações de cadastro e contato e as tags Open Graph/plagiarism em 11 páginas públicas. A sugestão Gemini retornou HTTP 200 pela hospedagem e a ação foi observada no log privado. As contas e listas descartáveis utilizadas foram removidas.
+
+O envio de e-mail aguarda um remetente válido do domínio e confirmação do recebimento real. O código inclui Return-Path e o parâmetro de envelope exigido pelo Postfix da Locaweb. Consulte as [regras de envio da Locaweb](https://www.locaweb.com.br/ajuda/wiki/como-enviar-e-mails-com-a-funcao-mail-do-php-hospedagem-de-sites/). Os formulários retornaram indisponibilidade de envio enquanto o remetente estava vazio; isso não comprova entrega. O certificado do domínio personalizado também continua pendente.

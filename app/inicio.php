@@ -149,10 +149,17 @@ function enviarEmail(string $destino, string $assunto, string $mensagem, ?string
 
     $headers = [
         'From' => $remetente,
+        'Return-Path' => $remetente,
+        'MIME-Version' => '1.0',
         'Content-Type' => 'text/plain; charset=UTF-8',
     ];
     if ($responder !== null && filter_var($responder, FILTER_VALIDATE_EMAIL)) {
         $headers['Reply-To'] = $responder;
+    }
+
+    // O Postfix da Locaweb exige o remetente também no envelope da mensagem.
+    if (PHP_OS_FAMILY !== 'Windows') {
+        return @mail($destino, $assunto, $mensagem, $headers, '-r' . escapeshellarg($remetente));
     }
 
     return @mail($destino, $assunto, $mensagem, $headers);
