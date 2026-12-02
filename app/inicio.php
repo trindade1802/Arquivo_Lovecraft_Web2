@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/banco.php';
+require_once __DIR__ . '/email.php';
 
 function config(string $chave, string $padrao = ''): string
 {
@@ -138,31 +139,6 @@ function urlAbsoluta(string $caminho): string
 {
     $base = rtrim(config('APP_URL'), '/');
     return $base === '' ? $caminho : $base . '/' . $caminho;
-}
-
-function enviarEmail(string $destino, string $assunto, string $mensagem, ?string $responder = null): bool
-{
-    $remetente = config('MAIL_FROM');
-    if (!filter_var($remetente, FILTER_VALIDATE_EMAIL) || !filter_var($destino, FILTER_VALIDATE_EMAIL)) {
-        return false;
-    }
-
-    $headers = [
-        'From' => $remetente,
-        'Return-Path' => $remetente,
-        'MIME-Version' => '1.0',
-        'Content-Type' => 'text/plain; charset=UTF-8',
-    ];
-    if ($responder !== null && filter_var($responder, FILTER_VALIDATE_EMAIL)) {
-        $headers['Reply-To'] = $responder;
-    }
-
-    // O Postfix da Locaweb exige o remetente também no envelope da mensagem.
-    if (PHP_OS_FAMILY !== 'Windows') {
-        return @mail($destino, $assunto, $mensagem, $headers, '-r' . escapeshellarg($remetente));
-    }
-
-    return @mail($destino, $assunto, $mensagem, $headers);
 }
 
 function limitarSessao(string $chave, int $segundos): bool
